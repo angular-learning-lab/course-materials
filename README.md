@@ -1,18 +1,27 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Angular 22 Course" width="100%">
+<img src="banner.png" alt="Angular 22 Course" width="100%">
 
 <br>
 
 ![Angular](https://img.shields.io/badge/Angular-22-c8102e?style=for-the-badge)
 ![Level](https://img.shields.io/badge/Level-Beginner-e8c48c?style=for-the-badge&labelColor=1f2a44)
 ![Price](https://img.shields.io/badge/Price-Free-1f7a4d?style=for-the-badge)
+![Volunteer](https://img.shields.io/badge/Taught%20by-Volunteer-1f2a44?style=for-the-badge)
 
 **A free, volunteer-led Angular 22 course for students of Eskişehir Osmangazi University (ESOGÜ)**
+
+Taught voluntarily by **Nisanur Atay**, senior full-stack developer.
 
 <sub>Organized with CISAR (Intelligent Systems Applications and Research Center).</sub>
 
 </div>
+
+---
+
+## 📢 Official announcement
+
+The course was announced by CISAR on the university website: [Angular 22 Eğitimi](https://cisar.ogu.edu.tr/Duyuru/Detay/24/angular-22-egitimi) (25 November 2026).
 
 ---
 
@@ -46,6 +55,10 @@ Please have a look at the following before the course begins. No need to rush du
 <summary><b>🇹🇷 Türkçe</b></summary>
 
 <br>
+
+### 📢 Resmi duyuru
+
+Eğitim, CISAR tarafından üniversitenin web sitesinde duyuruldu: [Angular 22 Eğitimi](https://cisar.ogu.edu.tr/Duyuru/Detay/24/angular-22-egitimi) (25 Kasım 2026). Eğitimi **gönüllü** olarak veriyorum.
 
 ### 🧰 Başlamadan önce
 

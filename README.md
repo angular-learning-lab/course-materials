@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Angular 22 Course" width="100%">
+<img src="assets/banner.png" alt="Angular 22 Course" width="100%">
 
 <br>
 
